@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T04:01:35Z",
-  "total_members": 14103,
+  "updated_at": "2026-12-29T12:09:03Z",
+  "total_members": 14104,
   "channels": {
     "es": {
       "members": 6233,
       "username": "pilotnetworkspain"
     },
     "eu": {
-      "members": 5478,
+      "members": 5477,
       "username": "pilotnetworkeurope"
     },
     "senasa": {
-      "members": 1096,
+      "members": 1097,
       "username": "pilotnetworksenasaustro"
     },
     "cabin": {
-      "members": 1296,
+      "members": 1297,
       "username": "cabinnetwork"
     }
   }
